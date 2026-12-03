@@ -1,0 +1,14 @@
+# Bytecode e arquivos compilados
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais
+venv/
+.venv/
+
+# Segredos e Variáveis 
+.env
+
+#Arquivos da IDE / Editor
+.vscode/
+.idea/
