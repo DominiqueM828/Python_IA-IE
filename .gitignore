@@ -1,14 +1,33 @@
-# Bytecode e arquivos compilados
-__pycache__/
-*.py[cod]
+# Segredos e credenciais (crítico)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
 
-# Ambientes virtuais
+# Ambiente virtual
 venv/
 .venv/
+env/
 
-# Segredos e Variáveis 
-.env
+# Cache e build do Python
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
 
-#Arquivos da IDE / Editor
+# Testes e linters
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+
+# Banco local, IDE e sistema
+*.sqlite3
+*.db
 .vscode/
 .idea/
+.DS_Store
